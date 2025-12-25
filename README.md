@@ -1,0 +1,2 @@
+# Intelligent-Passenger-Authentication-and-Service-Facilitation-Framework-
+AI-driven Intelligent Passenger Authentication &amp; Service Facilitation Framework: combines multimodal biometrics, behavioral and contextual data to produce confidence scores and dynamic risk assessments; offers adaptive authentication, edge privacy, API integration, biometric access, alerts, auditing, and bias monitoring.
